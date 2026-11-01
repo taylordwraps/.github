@@ -78,4 +78,4 @@ if [ -f .githooks/pre-commit ]; then
     echo "pre-commit will chain to ggshield if you install it later."
   fi
 fi
-echo "See AGENT-SYNC/README.md. Human-only commits: git commit --no-verify"
+echo "See https://github.com/drasticstatic/my-template/blob/main/AGENT-SYNC/README.md. Human-only commits: git commit --no-verify"

@@ -9,7 +9,7 @@
 # (rejecting) hook lives in my-template/.githooks/commit-msg. Install as
 # .githooks/commit-msg in the repository.
 #
-# Canonical form (see AGENT-SYNC/README.md — that file is the spec, this is the
+# Canonical form (see https://github.com/drasticstatic/my-template/blob/main/AGENT-SYNC/README.md — that file is the spec, this is the
 # enforcement of it):
 #
 #     Co-Authored-By: <Agent> · <Engine> · <Provider> [<Model>]
