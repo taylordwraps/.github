@@ -1,0 +1,70 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/banner-dark.svg">
+    <img alt="Taylor'd Wraps on GitHub: something is coming, a home for the shop's pages, kept ready. Design, print, install, brand, Warminster PA." src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/banner-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://taylordwraps.com"><img alt="The shop: taylordwraps.com" src="https://img.shields.io/badge/the_shop-taylordwraps.com-ec4899?style=flat-square"></a>
+  <a href="https://drasticstatic.github.io/taylordwraps-nextjs-preview/"><img alt="THE CARPORT" src="https://img.shields.io/badge/THE_CARPORT-website-a855f7?style=flat-square"></a>
+  <a href="https://drasticstatic.github.io/taylordwraps-public-preview/"><img alt="THE CAR SHOW" src="https://img.shields.io/badge/THE_CAR_SHOW-arcade-be185d?style=flat-square"></a>
+  <a href="https://taylordwraps.github.io/reading-room-public/"><img alt="Reading room" src="https://img.shields.io/badge/reading_room-for_visitors-9d174d?style=flat-square"></a>
+  <a href="https://github.com/taylordwraps/.github/blob/main/decks/welcome.marp.pdf"><img alt="Welcome deck" src="https://img.shields.io/badge/welcome-deck-2dd4bf?style=flat-square"></a>
+</p>
+
+## <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/sparkles.svg" width="24" height="24" alt=""> Something is coming
+
+Taylor'd Wraps does vinyl wraps, fleet graphics, colour changes and brand identity out of Warminster, PA. This is the
+shop's home on GitHub: set up, kept ready, and quiet until the shop wants it.
+
+- <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/globe.svg" width="16" height="16" alt=""> **Already live, a gift:** two websites built for the shop by a friend's lab, [THE CARPORT](https://drasticstatic.github.io/taylordwraps-nextjs-preview/) and [THE CAR SHOW](https://drasticstatic.github.io/taylordwraps-public-preview/). No sign-in, no payments, ever; the shop's store stays at [taylordwraps.com](https://taylordwraps.com).
+- <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a private reading room, the shop's procedures and its proposals, each a page with a PDF beside it.
+- <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/key-round.svg" width="16" height="16" alt=""> **No single point of failure:** the shop's seat here is an owner's, beside the lab's.
+
+## <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/book-open.svg" width="24" height="24" alt=""> Proposals, procedures and decks
+
+| | Where | What you'll find |
+| --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/presentation.svg" width="16" height="16" alt=""> | [Welcome deck](https://github.com/taylordwraps/.github/blob/main/decks/welcome.marp.pdf) ([slides](https://github.com/taylordwraps/.github/blob/main/decks/welcome.marp.html), [markdown](https://github.com/taylordwraps/.github/blob/main/decks/welcome.marp.md)) | *Something is coming*: the shop's home in seven short stops, from a first GitHub account to a helper reading beside you |
+| <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/globe.svg" width="16" height="16" alt=""> | [Reading room, for visitors](https://taylordwraps.github.io/reading-room-public/) | the public front page: what the shop has chosen to share, and the door to the members' room |
+| <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> | [Reading room, members](https://github.com/taylordwraps/reading-room) | everything written for the shop, for its owners and the readers it names (a 404 means "not yet", not "broken") |
+| <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/scroll-text.svg" width="16" height="16" alt=""> | [Procedures](https://github.com/taylordwraps/ops-standard-operating-procedures-public) | *this is how it is done*: the procedures the owners have listed for visitors |
+| <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/user-plus.svg" width="16" height="16" alt=""> | [SOP-COM-001, *New to GitHub: your first hour*](https://github.com/taylordwraps/ops-standard-operating-procedures-public/blob/main/COM/SOP-COM-001-new-to-github-your-first-hour.md) | your own account and password, the invitation, five words, a helper; optional, always |
+| <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/sprout.svg" width="16" height="16" alt=""> | Proposals | *ideas offered, never asked*: private to the owners, read through the reading room |
+| <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/git-merge.svg" width="16" height="16" alt=""> | [Gitmoji](https://github.com/drasticstatic/my-template/blob/main/GITMOJI.md) | every commit subject starts with one: `:sparkles: feat(scope): what changed` |
+
+## <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/users.svg" width="24" height="24" alt=""> People
+
+| | |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/heart.svg" width="16" height="16" alt=""> **Taylor'd Wraps** | the shop, and the only one who decides what is said about it |
+| <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/handshake.svg" width="16" height="16" alt=""> **Kenney** ([The Holy Earth Foundation](https://github.com/theholyearthfoundation)) | introduced the shop to the lab, and is the shop's one point of contact |
+| <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/flask-conical.svg" width="16" height="16" alt=""> **Christopher W** ([@drasticstatic](https://github.com/drasticstatic)) | built the websites as a gift and keeps this home, with his helpers Alfred ([Claude Code](https://drasticstatic.github.io/anthropas-argus-alfred-public-preview/)) and [Littlebird](https://drasticstatic.github.io/littlebird-ambassador-public-preview/) |
+
+## <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/building-2.svg" width="24" height="24" alt=""> Repositories
+
+| Repository | What it holds |
+| --- | --- |
+| [.github](https://github.com/taylordwraps/.github) | this profile, the welcome deck in `decks/`, and the defaults every repository here shares |
+| [reading-room-public](https://github.com/taylordwraps/reading-room-public) | the reading room's public front page, and only the pages listed for visitors (copied in by a sync, never edited by hand) |
+| [ops-standard-operating-procedures-public](https://github.com/taylordwraps/ops-standard-operating-procedures-public) | the procedures listed for visitors (copied in by a sync, never edited by hand) |
+
+Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`. Their names are public; their
+contents are not.
+
+## <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
+
+- [`ONBOARDING.md`](https://github.com/taylordwraps/.github/blob/main/ONBOARDING.md): **joined the organisation? start here**: two-factor sign-in, a helper, how the work is done
+- [`CONTRIBUTING.md`](https://github.com/taylordwraps/.github/blob/main/CONTRIBUTING.md): how to contribute, and the Gitmoji commit subject
+- [`SECURITY.md`](https://github.com/taylordwraps/.github/blob/main/SECURITY.md): reporting a security problem
+
+## <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/file-text.svg" width="24" height="24" alt=""> License
+
+- **Code:** MIT, see [`LICENSE`](https://github.com/taylordwraps/.github/blob/main/LICENSE)
+- **Written content:** CC BY-SA 4.0, see [`LICENSE-CONTENT`](https://github.com/taylordwraps/.github/blob/main/LICENSE-CONTENT)
+- **The Taylor'd Wraps name, logo and marks:** the shop's own, covered by neither licence, see [`TRADEMARKS.md`](https://github.com/taylordwraps/.github/blob/main/TRADEMARKS.md)
+
+---
+
+<p align="center"><sub>Kept ready by the drasticstatic lab as a gift. The shop is welcome to reshape this space whenever it likes. Icons: Lucide (ISC).</sub></p>
