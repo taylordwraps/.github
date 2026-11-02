@@ -2,6 +2,8 @@
 
 *For people joining the organisation, and for the AI helpers who read beside them.*
 
+**Never heard of GitHub? Start with [Opening your gift](OPENING-YOUR-GIFT.md)** ([PDF](OPENING-YOUR-GIFT.pdf)): what the shop was given, what to expect and your first ten minutes, in wrap-shop words. Five minutes, and it asks you for nothing.
+
 ## Who is who
 
 - **Taylor'd Wraps**, the shop, owns this organisation and decides everything said about it. Its seat is an owner's.

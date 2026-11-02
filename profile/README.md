@@ -55,6 +55,7 @@ contents are not.
 
 ## <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
 
+- [`OPENING-YOUR-GIFT.md`](https://github.com/taylordwraps/.github/blob/main/OPENING-YOUR-GIFT.md): **never heard of GitHub? read this first**: what the shop was given and your first ten minutes, in wrap-shop words
 - [`ONBOARDING.md`](https://github.com/taylordwraps/.github/blob/main/ONBOARDING.md): **joined the organisation? start here**: two-factor sign-in, a helper, how the work is done
 - [`CONTRIBUTING.md`](https://github.com/taylordwraps/.github/blob/main/CONTRIBUTING.md): how to contribute, and the Gitmoji commit subject
 - [`SECURITY.md`](https://github.com/taylordwraps/.github/blob/main/SECURITY.md): reporting a security problem
