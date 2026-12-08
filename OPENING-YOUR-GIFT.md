@@ -18,7 +18,7 @@
 
 1. <img src="profile/assets/icons/gift.svg" width="16" height="16" alt=""> **The shop was given two websites, and a safe place to keep everything about them.** That place is called GitHub.
 2. <img src="profile/assets/icons/hand-heart.svg" width="16" height="16" alt=""> **You owe nothing and you don't have to learn anything.** The shop runs exactly as it does today. If this sits untouched for a year, it waits.
-3. <img src="profile/assets/icons/footprints.svg" width="16" height="16" alt=""> **Your first ten minutes:** make an account, type your own password, send your username to Kenney. Then back to work.
+3. <img src="profile/assets/icons/footprints.svg" width="16" height="16" alt=""> **Your first ten minutes:** make an account, type your own password, tick two boxes that keep your email address private, send your username to Kenney. Then back to work.
 4. <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> **Your password is only yours.** Nobody who is really helping you will ever ask for it, or for a code sent to your phone.
 5. <img src="profile/assets/icons/sprout.svg" width="16" height="16" alt=""> **It can grow, if the shop wants it to.** There's a look ahead further down. It's optional, like everything here.
 
@@ -58,7 +58,7 @@ them in:
 ## <img src="profile/assets/icons/map.svg" width="24" height="24" alt=""> What to expect
 
 **What will happen**
-- <img src="profile/assets/icons/mail.svg" width="16" height="16" alt=""> An email from GitHub, inviting you to join `taylordwraps`. It waits for you.
+- <img src="profile/assets/icons/mail.svg" width="16" height="16" alt=""> An email from GitHub, inviting you to join `taylordwraps`. Its link works for seven days. There is no hurry: it is sent after you've sent your username, whenever that suits, and a fresh one any time you ask Kenney.
 - <img src="profile/assets/icons/bell.svg" width="16" height="16" alt=""> Some more emails, when things change. You can turn these down in GitHub's settings, or ignore them.
 - <img src="profile/assets/icons/bot.svg" width="16" height="16" alt=""> You may see AI helpers named in the history, like Alfred and Littlebird. They do the typing; a person says yes to what they prepare.
 
@@ -74,7 +74,8 @@ And wanting a change on the websites is still **one message to Kenney.** You nev
 ```mermaid
 flowchart LR
   A["Read this page"] --> B["Make an account<br/>(you type your own password)"]
-  B --> C["Send your username<br/>to Kenney"]
+  B --> P["Keep your email private<br/>(two boxes in Settings)"]
+  P --> C["Send your username<br/>to Kenney"]
   C --> D["Back to the shop"]
   D -. "another day" .-> E["The first hour<br/>(SOP-COM-001)"]
 ```
@@ -83,7 +84,8 @@ flowchart LR
 2. **Type a password of your own.** Nobody else types it, sees it or keeps it. *You should see:* a box asking for a username.
 3. Choose a username. It's public and it lasts, so pick one you'd be happy to see on the side of a van. *You should see:* a puzzle, or a code sent to your email.
 4. Enter the code and choose the **Free** plan. *You should see:* a nearly empty page, with a little patterned picture at the top right.
-5. Send **only your username** to Kenney, wherever you already talk.
+5. **Keep your email address private.** Part of the shop's home is public, like the front window, and every change saved on GitHub carries the email address of whoever made it, for anyone to read. GitHub can put a stand-in address there instead. Press the little picture at the top right, then **Settings**, then **Emails**, and tick both **Keep my email addresses private** and **Block command line pushes that expose my email**. Do this before you change anything; it may already be ticked. *You should see:* both boxes ticked. Under the first, GitHub names the stand-in address, which ends in `users.noreply.github.com`.
+6. Send **only your username** to Kenney, wherever you already talk.
 
 That's all for today. When you have an hour, [SOP-COM-001, *New to GitHub: your first hour*](https://github.com/taylordwraps/ops-standard-operating-procedures-public/blob/main/COM/SOP-COM-001-new-to-github-your-first-hour.md)
 goes on from here, one step at a time: two-factor sign-in, accepting the invitation, five words, and reading your room
@@ -96,7 +98,8 @@ in a browser. Nothing in it asks you to type a command.
 | <img src="profile/assets/icons/wrench.svg" width="16" height="16" alt=""> | Can I break it? | Reading can't break anything. A change waits for a sign-off, like any proof, and a signed-off change can be taken back, which is more than you can say for vinyl. |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | Is it really the shop's? | You're an owner, so you see everything and decide who else can. The second owner is a spare key, not a landlord. |
 | <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | Do I need to learn to code? | No. Most of it is pages you read. |
-| <img src="profile/assets/icons/circle-dashed.svg" width="16" height="16" alt=""> | What if I'm slammed and ignore it? | It waits. Nothing expires because you were busy with a fleet job. |
+| <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | Can people see my email address? | Not once the two boxes in step 5 are ticked: GitHub then signs your changes with a stand-in address. Your username can be seen, and so can a change made in the front window. Your email address, your password and your sign-in codes cannot. |
+| <img src="profile/assets/icons/circle-dashed.svg" width="16" height="16" alt=""> | What if I'm slammed and ignore it? | Nothing is lost, and nobody will mind. The link in GitHub's email stops working after seven days, and that is all. The shop's home waits through any fleet job, and a fresh invitation is one message to Kenney away. |
 | <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | What if the people who set this up move on? | That's why there are two owners. Everything is ordinary files you can download, and anyone you hire can read them. |
 | <img src="profile/assets/icons/shield-alert.svg" width="16" height="16" alt=""> | Someone is asking for my password or a code. | The answer is no, whoever they say they are. Tell Kenney. |
 
