@@ -48,3 +48,4 @@ Don't change anything."*
 - Changes arrive by pull request into `main`; a person merges with a merge commit (never a squash, never a helper).
 - Commit subjects start with one gitmoji ([GITMOJI.md](https://github.com/drasticstatic/my-template/blob/main/GITMOJI.md)); `sh scripts/install-hooks.sh` once per clone.
 - Asking for a change to the websites is still one message to Kenney (SOP-OPS-001). Nothing here is needed for that.
+- The keepers list their own work in Linear. [Joining us in Linear](JOINING-US-IN-LINEAR.md) says what is there, if you ever want to look. It asks nothing of you.
