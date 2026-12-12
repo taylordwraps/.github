@@ -16,9 +16,10 @@
 walks it step by step. In short:
 
 1. Your own account at `github.com/signup`. **You type your own password**; nobody else ever sees it.
-2. Two-factor sign-in on (this organisation requires it). Keep the recovery codes with important papers.
-3. Send only your **username** to the person who introduced you. Accept the invitation (email, or the bell icon).
-4. Open the reading room, [`taylordwraps/reading-room`](https://github.com/taylordwraps/reading-room), while signed in.
+2. **Keep your email address private, before you change anything.** Picture (top right), **Settings**, **Emails**: tick both **Keep my email addresses private** and **Block command line pushes that expose my email**. Part of the shop's home is public, and every change carries the email address of whoever made it.
+3. Two-factor sign-in on (this organisation requires it). Keep the recovery codes with important papers.
+4. Send only your **username** to the person who introduced you. Accept the invitation (email, or the bell icon).
+5. Open the reading room, [`taylordwraps/reading-room`](https://github.com/taylordwraps/reading-room), while signed in.
 
 ## What is private, what is public
 
