@@ -4,6 +4,7 @@
     <img alt="Taylor'd Wraps on GitHub: something is coming, a home for the shop's pages, kept ready. Design, print, install, brand, Warminster PA." src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/banner-light.svg" width="100%">
   </picture>
 </p>
+<p align="center"><sub><a href="https://taylordwraps.github.io/replay/">Play it again</a></sub></p>
 
 <p align="center">
   <a href="https://taylordwraps.com"><img alt="The shop: taylordwraps.com" src="https://img.shields.io/badge/the_shop-taylordwraps.com-ec4899?style=flat-square"></a>
