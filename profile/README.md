@@ -49,9 +49,10 @@ shop's home on GitHub: set up, kept ready, and quiet until the shop wants it.
 | [.github](https://github.com/taylordwraps/.github) | this profile, the welcome deck in `decks/`, and the defaults every repository here shares |
 | [reading-room-public](https://github.com/taylordwraps/reading-room-public) | the reading room's public front page, and only the pages listed for visitors (copied in by a sync, never edited by hand) |
 | [ops-standard-operating-procedures-public](https://github.com/taylordwraps/ops-standard-operating-procedures-public) | the procedures listed for visitors (copied in by a sync, never edited by hand) |
+| [changelog-astro-public](https://github.com/taylordwraps/changelog-astro-public) | the AstroLog's built pages: everything done to the shop's home, in plain words, served at [taylordwraps.github.io/changelog-astro-public](https://taylordwraps.github.io/changelog-astro-public/) (copied in by a machine, never edited by hand) |
 
-Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`. Their names are public; their
-contents are not.
+Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, and `changelog-astro`, where
+the AstroLog's entries are written. Their names are public; their contents are not.
 
 ## <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
 
