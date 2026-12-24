@@ -71,3 +71,5 @@ the AstroLog's entries are written. Their names are public; their contents are n
 ---
 
 <p align="center"><sub>Kept ready by the drasticstatic lab as a gift. The shop is welcome to reshape this space whenever it likes. Icons: Lucide (ISC).</sub></p>
+
+<p align="center"><sub><a href="https://github.com/taylordwraps/.github/blob/main/DISCLAIMER.md">Disclaimer: offered as it is, in plain words</a></sub></p>
