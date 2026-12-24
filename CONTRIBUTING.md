@@ -1,8 +1,26 @@
 # Contributing
 
-> **Joined the organisation?** Start with [`ONBOARDING.md`](./ONBOARDING.md): two-factor sign-in, connecting your AI helper, and how the work is done.
+*How a change gets into `taylordwraps`'s repositories.*
 
-This is the default contributing guide for every repository under `taylordwraps` that has no `CONTRIBUTING.md` of its own.
+## In short
+
+- Anyone may suggest a change. Nothing is accepted until a person with the role has read it.
+- A small fix (a typo, a broken link): open a pull request. Anything bigger: open an issue first.
+- Never put private or personal details, a password or a key into git.
+- A security problem does not go in an issue: see [SECURITY.md](https://github.com/taylordwraps/.github/blob/main/SECURITY.md).
+
+> **Joined the organisation?** Start with [ONBOARDING.md](https://github.com/taylordwraps/.github/blob/main/ONBOARDING.md): two-factor sign-in, connecting your AI helper, and how the work is done.
+
+GitHub shows this page on every repository under `taylordwraps` that has no `CONTRIBUTING.md` of its own.
+
+## Words used here
+
+- **Repository** ("repo"): a folder of files, with its whole history.
+- **Issue**: a note on a repository: a question, a mistake, an idea. On a public repository anyone can read it.
+- **Branch**: a separate line of work, so the shared copy stays as it is while you change things.
+- **Commit**: one saved step of work, with a short message saying what changed.
+- **Pull request**: a change laid out so a person can read every line before it goes anywhere.
+- **Merge**: accepting that change into the shared copy.
 
 ## Before you contribute
 
@@ -14,30 +32,44 @@ These pages are about a real shop and its customers. Please:
 - When you're unsure whether wording about the shop is right, open an issue and ask first. The shop decides what is
   said about it.
 
-## How to contribute
+## How a change travels
 
-1. A small fix (a typo, a broken link) can go straight to a pull request into `main`.
-2. For anything larger, open an issue first so it can be talked through.
-3. A person with the role merges, **with a merge commit, never a squash**, so every author's credit survives. Helpers
-   (AI assistants) open pull requests; they never merge.
-4. Public rooms (`*-public`) are written by their syncs only. Change the private source instead.
+1. **Talk first** if it is bigger than a typo: open an issue on that repository.
+2. **Make a short branch** and keep it to one change. Not a member? "Fork" the repository first: that makes your
+   own copy to change.
+3. **Open a pull request into `main`.** Say what changed and why. If there is an issue about it, name it.
+4. **A person with the role merges, with a merge commit, never a squash** (a squash folds all the commits into one
+   and drops who did what). AI helpers may open pull requests; they never merge.
+5. Repositories ending in `-public` are filled by an automatic copy from a private one. Change the private source,
+   not the public copy.
 
-## Commit messages: Gitmoji
+## Commit messages
 
-Every commit subject starts with **one gitmoji in its colon form**, then a type, an optional scope, and the subject:
+Start each commit subject with one gitmoji (a short picture code) and a type, then plain words:
 
 ```text
-:sparkles: feat(room): the welcome deck is linked from the front page
-:bug: fix(sop): SOP-IT-002 points at the right team
 :memo: docs(readme): the reading room explained in plain words
+:sparkles: feat(profile): the welcome deck linked from the front page
+:bug: fix(site): the map link
 ```
 
-The twelve the fleet uses, and why the colon form, are in
-[GITMOJI.md](https://github.com/drasticstatic/my-template/blob/main/GITMOJI.md). It is warn-only: a commit that doesn't
-follow it still lands, with a one-line hint. Run `sh scripts/install-hooks.sh` once per clone for that hint and for the
-secret scan. If an AI helped, credit it with one `Co-Authored-By:` line
-([the spec](https://github.com/drasticstatic/my-template/blob/main/AGENT-SYNC/README.md)).
+[GITMOJI.md](https://github.com/drasticstatic/my-template/blob/main/GITMOJI.md) lists the twelve these repositories use, and why they are written as `:name:`. It is a hint:
+a commit that does not follow it still goes through. In your own copy, run `sh scripts/install-hooks.sh` once
+(where the repository has that script) to get the hint and the secret scan.
 
-## Reporting problems
+## If an AI helped
 
-Security issues go through [`SECURITY.md`](./SECURITY.md), not a public issue. Anything else is welcome as an issue.
+Say so at the end of the commit message, on two lines ([the full spec](https://github.com/drasticstatic/my-template/blob/main/AGENT-SYNC/README.md)):
+
+```text
+Co-Authored-By: <helper> · <tool> · <company> [<model>]
+<Platform>-Session: <link or id of the session>
+```
+
+## Where to ask
+
+Open an issue on the repository, or look in [CONTACTS.md](https://github.com/taylordwraps/.github/blob/main/CONTACTS.md).
+
+## Licences
+
+What you may reuse, and how, is explained in plain words in [LICENSE-NOTE.md](https://github.com/taylordwraps/.github/blob/main/LICENSE-NOTE.md).
