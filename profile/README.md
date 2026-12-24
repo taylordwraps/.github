@@ -1,10 +1,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/banner-dark.svg">
-    <img alt="Taylor'd Wraps on GitHub: something is coming, a home for the shop's pages, kept ready. Design, print, install, brand, Warminster PA." src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/banner-light.svg" width="100%">
+    <img alt="Taylor'd Wraps on GitHub: a plain van stands in a bay while a roll of vinyl lays twelve coloured strips over it, one for each repository, and a squeegee smooths each one down. Something is coming: a home for the shop's pages, kept ready. Design, print, install, brand. Warminster, PA." src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/banner-light.svg" width="100%">
   </picture>
 </p>
-<p align="center"><sub><a href="https://taylordwraps.github.io/replay/">Play it again</a></sub></p>
+<p align="center"><sub><a href="https://taylordwraps.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
   <a href="https://taylordwraps.com"><img alt="The shop: taylordwraps.com" src="https://img.shields.io/badge/the_shop-taylordwraps.com-ec4899?style=flat-square"></a>
@@ -71,3 +71,11 @@ the AstroLog's entries are written. Their names are public; their contents are n
 ---
 
 <p align="center"><sub>Kept ready by the drasticstatic lab as a gift. The shop is welcome to reshape this space whenever it likes. Icons: Lucide (ISC).</sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/banner-first-dark.svg">
+    <img alt="The first banner of Taylor'd Wraps on GitHub, kept: the shop's name over a strip of grape, magenta and teal, with light passing across it. Something is coming: a home for the shop's pages, kept ready. Design, print, install, brand, Warminster PA." src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/banner-first-light.svg" width="100%">
+  </picture>
+</p>
+<p align="center"><sub>The first banner, kept. <a href="https://taylordwraps.github.io/replay/">Play it again</a></sub></p>
