@@ -8,6 +8,8 @@
 
 <p align="center">
   <a href="https://taylordwraps.com"><img alt="The shop: taylordwraps.com" src="https://img.shields.io/badge/the_shop-taylordwraps.com-ec4899?style=flat-square"></a>
+  <a href="https://taylordwraps.github.io/"><img alt="Front page: taylordwraps.github.io" src="https://img.shields.io/badge/front_page-taylordwraps.github.io-be185d?style=flat-square"></a>
+  <a href="https://taylordwraps.github.io/changelog-astro-public/"><img alt="Taylor'd Wraps AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-9d174d?style=flat-square"></a>
   <a href="https://drasticstatic.github.io/taylordwraps-nextjs-preview/"><img alt="THE CARPORT" src="https://img.shields.io/badge/THE_CARPORT-website-a855f7?style=flat-square"></a>
   <a href="https://drasticstatic.github.io/taylordwraps-public-preview/"><img alt="THE CAR SHOW" src="https://img.shields.io/badge/THE_CAR_SHOW-arcade-be185d?style=flat-square"></a>
   <a href="https://taylordwraps.github.io/reading-room-public/"><img alt="Reading room" src="https://img.shields.io/badge/reading_room-for_visitors-9d174d?style=flat-square"></a>
