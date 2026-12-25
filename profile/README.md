@@ -8,6 +8,8 @@
 
 <p align="center">
   <a href="https://taylordwraps.com"><img alt="The shop: taylordwraps.com" src="https://img.shields.io/badge/the_shop-taylordwraps.com-ec4899?style=flat-square"></a>
+  <a href="https://taylordwraps.github.io/"><img alt="Front page: taylordwraps.github.io" src="https://img.shields.io/badge/front_page-taylordwraps.github.io-be185d?style=flat-square"></a>
+  <a href="https://taylordwraps.github.io/changelog-astro-public/"><img alt="Taylor'd Wraps AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-9d174d?style=flat-square"></a>
   <a href="https://drasticstatic.github.io/taylordwraps-nextjs-preview/"><img alt="THE CARPORT" src="https://img.shields.io/badge/THE_CARPORT-website-a855f7?style=flat-square"></a>
   <a href="https://drasticstatic.github.io/taylordwraps-public-preview/"><img alt="THE CAR SHOW" src="https://img.shields.io/badge/THE_CAR_SHOW-arcade-be185d?style=flat-square"></a>
   <a href="https://taylordwraps.github.io/reading-room-public/"><img alt="Reading room" src="https://img.shields.io/badge/reading_room-for_visitors-9d174d?style=flat-square"></a>
@@ -20,7 +22,7 @@ Taylor'd Wraps does vinyl wraps, fleet graphics, color changes and brand identit
 [taylordwraps.com](https://taylordwraps.com). This is a home for the shop on GitHub, built by a friend as a gift: building in progress.
 
 - <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A gift, and the shop's to keep, change or take down.** Christopher W, a friend, set it up with his AI helpers; the shop did not write these pages. One message to Kenney, or a reply to Christopher, changes a word, a page, or all of it. No GitHub needed, and nothing is owed.
-- <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Start here:** [the front door](https://taylordwraps.github.io/), then [the shop's work](https://taylordwraps.github.io/work/) and [a van to paint for fun](https://taylordwraps.github.io/wrap/). New to GitHub? [Opening your gift](https://github.com/taylordwraps/.github/blob/main/OPENING-YOUR-GIFT.md) takes five minutes.
+- <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Start here:** the front page, by its badge above, then [the shop's work](https://taylordwraps.github.io/work/) and [a van to paint for fun](https://taylordwraps.github.io/wrap/). New to GitHub? [Opening your gift](https://github.com/taylordwraps/.github/blob/main/OPENING-YOUR-GIFT.md) takes five minutes.
 - <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/globe.svg" width="16" height="16" alt=""> **Already live:** two websites built for the shop by a friend's lab, [THE CARPORT](https://drasticstatic.github.io/taylordwraps-nextjs-preview/) and [THE CAR SHOW](https://drasticstatic.github.io/taylordwraps-public-preview/). No sign-in, no payments, ever; the shop's store stays at [taylordwraps.com](https://taylordwraps.com).
 - <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a private reading room, the shop's procedures and its proposals, each a page with a PDF beside it.
 - <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/key-round.svg" width="16" height="16" alt=""> **No single point of failure:** a seat is kept here for the shop, an owner's, beside the lab's.
@@ -49,7 +51,7 @@ Taylor'd Wraps does vinyl wraps, fleet graphics, color changes and brand identit
 
 | Repository | What it holds |
 | --- | --- |
-| [taylordwraps.github.io](https://github.com/taylordwraps/taylordwraps.github.io) | the front door, served at [taylordwraps.github.io](https://taylordwraps.github.io/) |
+| [taylordwraps.github.io](https://github.com/taylordwraps/taylordwraps.github.io) | the front page's source |
 | [.github](https://github.com/taylordwraps/.github) | this profile, the welcome deck in `decks/`, and the defaults every repository here shares |
 | [reading-room-public](https://github.com/taylordwraps/reading-room-public) | the reading room's public front page, and only the pages listed for visitors (copied in by a sync, never edited by hand) |
 | [ops-standard-operating-procedures-public](https://github.com/taylordwraps/ops-standard-operating-procedures-public) | the procedures listed for visitors (copied in by a sync, never edited by hand) |
