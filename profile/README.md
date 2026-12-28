@@ -4,6 +4,7 @@
     <img alt="Taylor'd Wraps on GitHub: a plain van stands in a bay while a roll of vinyl lays twelve colored strips over it, one for each repository, and a squeegee smooths each one down. Something is coming: a home for the shop's pages, kept ready. Design, print, install, brand. Warminster, PA." src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/banner-light.svg" width="100%">
   </picture>
 </p>
+<p align="center"><strong>Unofficial: this home was set up by a friend, not by Taylor'd Wraps.</strong> The shop's own site, <a href="https://taylordwraps.com">taylordwraps.com</a>, is the real one. One word from the shop hands this home over or takes it down.</p>
 <p align="center"><sub><a href="https://taylordwraps.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
