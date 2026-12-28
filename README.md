@@ -5,9 +5,9 @@
 
 # Taylor'd Wraps: .github
 
-*The organisation's profile, its welcome deck, and the defaults every repository here shares.*
+*The organisation's profile, its two short decks, and the defaults every repository here shares.*
 
-![Holds](https://img.shields.io/badge/Holds-profile_·_deck_·_defaults-ec4899?style=flat-square)
+![Holds](https://img.shields.io/badge/Holds-profile_·_decks_·_defaults-ec4899?style=flat-square)
 [![Licence](https://img.shields.io/badge/Licence-MIT_·_CC_BY--SA-9d174d?style=flat-square)](./LICENSE)
 [![Live](https://img.shields.io/badge/Live-taylordwraps.com-be185d?style=flat-square)](https://taylordwraps.com)
 ![For](https://img.shields.io/badge/For-Everyone_who_arrives-64748b?style=flat-square)
@@ -27,7 +27,7 @@
 | | Where | What it holds |
 |---|---|---|
 | <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> | [`profile/`](profile/) | the organisation page GitHub shows, with its banners and icons |
-| <img src="assets/icons/presentation.svg" width="16" height="16" alt=""> | [`decks/`](decks/) | the welcome deck |
+| <img src="assets/icons/presentation.svg" width="16" height="16" alt=""> | [`decks/`](decks/) | two short decks on slides, each a PDF to open: [*Opening your gift*](decks/opening-your-gift.marp.pdf) ([source](decks/opening-your-gift.marp.md)) and the [welcome](decks/welcome.marp.pdf) ([source](decks/welcome.marp.md)) |
 | <img src="assets/icons/gift.svg" width="16" height="16" alt=""> | [`OPENING-YOUR-GIFT.md`](OPENING-YOUR-GIFT.md) | what the shop has been given, in plain words, with a [PDF](OPENING-YOUR-GIFT.pdf) |
 | <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> | [`ONBOARDING.md`](ONBOARDING.md) | for anyone who has joined: two-factor sign-in, connecting a helper, how the work is done |
 | <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`CONTRIBUTING.md`](CONTRIBUTING.md) | the default contributing guide for repositories here that have none of their own |
