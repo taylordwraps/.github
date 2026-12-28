@@ -25,7 +25,7 @@ walks it step by step. In short:
 
 | Public (anyone) | Private (owners, and the readers they name) |
 |---|---|
-| this `.github` repository: the profile, the [welcome deck](decks/welcome.marp.pdf) | `reading-room`: everything written for the shop |
+| this `.github` repository: the profile, the decks ([welcome](decks/welcome.marp.pdf), [opening your gift](decks/opening-your-gift.marp.pdf)) | `reading-room`: everything written for the shop |
 | `reading-room-public`: the [visitors' front page](https://taylordwraps.github.io/reading-room-public/) | `proposals`: ideas offered to the shop |
 | `ops-standard-operating-procedures-public`: the procedures listed for visitors | `ops-standard-operating-procedures`: every procedure |
 
