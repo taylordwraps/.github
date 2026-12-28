@@ -9,7 +9,7 @@
 *Read this one first. It takes five minutes, and it asks you for nothing.*
 
 ![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-ec4899?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--02-be185d?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--25-be185d?style=flat-square)
 ![For](https://img.shields.io/badge/For-Taylor%27d_Wraps-64748b?style=flat-square)
 
 </div>
@@ -97,6 +97,7 @@ in a browser. Nothing in it asks you to type a command.
 |---|---|---|
 | <img src="profile/assets/icons/wrench.svg" width="16" height="16" alt=""> | Can I break it? | Reading can't break anything. A change waits for a sign-off, like any proof, and a signed-off change can be taken back, which is more than you can say for vinyl. |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | Is it really the shop's? | You're an owner, so you see everything and decide who else can. The second owner is a spare key, not a landlord. |
+| <img src="profile/assets/icons/hand-heart.svg" width="16" height="16" alt=""> | What if I don't want this, or part of it? | Say so, in one message to Kenney or a reply to Christopher. A word or a page changes, or all of it comes down. It's yours to change or take down, and you don't need a reason. |
 | <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | Do I need to learn to code? | No. Most of it is pages you read. |
 | <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | Can people see my email address? | Not once the two boxes in step 5 are ticked: GitHub then signs your changes with a stand-in address. Your username can be seen, and so can a change made in the front window. Your email address, your password and your sign-in codes cannot. |
 | <img src="profile/assets/icons/circle-dashed.svg" width="16" height="16" alt=""> | What if I'm slammed and ignore it? | Nothing is lost, and nobody will mind. The link in GitHub's email stops working after seven days, and that is all. The shop's home waits through any fleet job, and a fresh invitation is one message to Kenney away. |
