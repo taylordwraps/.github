@@ -4,7 +4,7 @@
     <img alt="Taylor'd Wraps on GitHub: a plain van stands in a bay while a roll of vinyl lays twelve colored strips over it, one for each repository, and a squeegee smooths each one down. Something is coming: a home for the shop's pages, kept ready. Design, print, install, brand. Warminster, PA." src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/banner-light.svg" width="100%">
   </picture>
 </p>
-<p align="center"><strong>Unofficial: this home was set up by a friend, not by Taylor'd Wraps.</strong> The shop's own site, <a href="https://taylordwraps.com">taylordwraps.com</a>, is the real one. One word from the shop hands this home over or takes it down.</p>
+<p align="center"><strong>Unofficial: this home was set up by a friend, not by Taylor'd Wraps.</strong> The shop's own site, <a href="https://taylordwraps.com">taylordwraps.com</a>, is the real one. This home is still finding its fit with what the shop is doing, and becomes the shop's only if the shop takes the keys. One word from the shop hands it over or takes it down.</p>
 <p align="center"><sub><a href="https://taylordwraps.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
@@ -20,9 +20,9 @@
 ## <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/sparkles.svg" width="24" height="24" alt=""> Something is coming
 
 Taylor'd Wraps does vinyl wraps, fleet graphics, color changes and brand identity out of Warminster, PA. Its own site and store are at
-[taylordwraps.com](https://taylordwraps.com). This is a home for the shop on GitHub, built by a friend as a gift: building in progress.
+[taylordwraps.com](https://taylordwraps.com). This is a home for the shop on GitHub, built by a friend as a gift, unofficial: building in progress. It is still finding its fit with what the shop is doing, and becomes the shop's only if the shop takes the keys.
 
-- <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A gift, and the shop's to keep, change or take down.** Christopher W, a friend, set it up with his AI helpers; the shop did not write these pages. One message to Kenney, or a reply to Christopher, changes a word, a page, or all of it. No GitHub needed, and nothing is owed.
+- <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/gift.svg" width="16" height="16" alt=""> **An unofficial gift, and the shop's to keep, change or take down.** Christopher W, a friend, set it up with his AI helpers; the shop did not write these pages. One message to Kenney, or a reply to Christopher, changes a word, a page, or all of it. No GitHub needed, and nothing is owed.
 - <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Start here:** the front page, by its badge above, then [the shop's work](https://taylordwraps.github.io/work/) and [a van to paint for fun](https://taylordwraps.github.io/wrap/). New to GitHub? [Opening your gift](https://github.com/taylordwraps/.github/blob/main/OPENING-YOUR-GIFT.md) takes five minutes, as a page or [on slides](https://github.com/taylordwraps/.github/blob/main/decks/opening-your-gift.marp.pdf).
 - <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/globe.svg" width="16" height="16" alt=""> **Already live:** two websites built for the shop by a friend's lab, [THE CARPORT](https://drasticstatic.github.io/taylordwraps-nextjs-preview/) and [THE CAR SHOW](https://drasticstatic.github.io/taylordwraps-public-preview/). No sign-in, no payments, ever; the shop's store stays at [taylordwraps.com](https://taylordwraps.com).
 - <img src="https://raw.githubusercontent.com/taylordwraps/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a private reading room, the shop's procedures and its proposals, each a page with a PDF beside it.
@@ -80,7 +80,7 @@ Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `p
 
 ---
 
-<p align="center"><sub>Kept ready by the drasticstatic lab as a gift. The shop is welcome to reshape this space whenever it likes. Icons: Lucide (ISC).</sub></p>
+<p align="center"><sub>Unofficial: kept ready by the drasticstatic lab as a gift. The shop is welcome to reshape this space whenever it likes. Icons: Lucide (ISC).</sub></p>
 
 <p align="center"><sub><a href="https://github.com/taylordwraps/.github/blob/main/DISCLAIMER.md">Disclaimer: offered as it is, in plain words</a></sub></p>
 

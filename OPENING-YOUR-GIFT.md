@@ -14,6 +14,8 @@
 
 </div>
 
+> **Unofficial.** A friend set this up, not the shop, and the shop's own site, [taylordwraps.com](https://taylordwraps.com), is the real one. This home is still finding its fit with what the shop is doing, and becomes the shop's only if the shop takes the keys. One word from the shop hands it over or takes it down.
+
 ## <img src="profile/assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
 1. <img src="profile/assets/icons/gift.svg" width="16" height="16" alt=""> **The shop was given two websites, and a safe place to keep everything about them.** That place is called GitHub.
