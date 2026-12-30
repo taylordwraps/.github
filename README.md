@@ -1,3 +1,6 @@
+> **Unofficial: set up by a friend, not by Taylor'd Wraps.** It is still finding its fit with what the shop is doing, and becomes the shop's only if the shop takes the keys. The shop's own site,
+> <https://taylordwraps.com>, is the real one. One word from the shop hands this home over or takes it down.
+
 <!-- readme-standard: 2026-11-02 -->
 <div align="center">
 

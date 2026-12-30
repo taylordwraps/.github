@@ -9,10 +9,12 @@
 *Read this one first. It takes five minutes, and it asks you for nothing.*
 
 ![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-ec4899?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--25-be185d?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--29-be185d?style=flat-square)
 ![For](https://img.shields.io/badge/For-Taylor%27d_Wraps-64748b?style=flat-square)
 
 </div>
+
+> **Unofficial.** A friend set this up, not the shop, and the shop's own site, [taylordwraps.com](https://taylordwraps.com), is the real one. This home is still finding its fit with what the shop is doing, and becomes the shop's only if the shop takes the keys. One word from the shop hands it over or takes it down.
 
 ## <img src="profile/assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 

@@ -62,7 +62,7 @@ style: |
 
 ## What this GitHub thing is, in wrap-shop words. Five minutes, and it asks you for nothing.
 
-<span class="small">Christopher, a friend, set this home up with his AI helpers. The shop did not write these pages, so nothing here is official. The shop's own site is [taylordwraps.com](https://taylordwraps.com), and nothing here touches it.</span>
+<span class="small">Christopher, a friend, set this home up with his AI helpers. The shop did not write these pages: this is unofficial. It is still finding its fit with what the shop is doing, and becomes the shop's only if the shop takes the keys. The shop's own site is [taylordwraps.com](https://taylordwraps.com), and nothing here touches it.</span>
 
 <div class="cmyk"></div>
 

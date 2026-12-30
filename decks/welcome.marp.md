@@ -55,7 +55,7 @@ style: |
 
 ## A home for the shop's pages, kept ready: seven short stops for the day it is wanted
 
-<span class="small">A teaser. The websites built for the shop are already live; this home waits, with nothing asked of anyone, until the shop wants it. Every slide points at a real page. Nothing here asks you to type a command.</span>
+<span class="small">A teaser. The websites built for the shop are already live; this home waits, with nothing asked of anyone, until the shop wants it. Unofficial: a friend set this up, not the shop. It is still finding its fit with what the shop is doing, and becomes the shop's only if the shop takes the keys. Every slide points at a real page. Nothing here asks you to type a command.</span>
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
 
